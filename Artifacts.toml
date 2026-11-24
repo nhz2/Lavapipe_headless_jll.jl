@@ -1,0 +1,9 @@
+[[Lavapipe_headless]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a571b35d03671f3677b5e646b664e0f5d5fd86bb"
+os = "windows"
+
+    [[Lavapipe_headless.download]]
+    sha256 = "8d4138a2e40dda462a9ba6f6e61998d6ebd330cac98fce7cdfad976c4eb119de"
+    url = "https://github.com/nhz2/Lavapipe_headless_jll.jl/releases/download/Lavapipe_headless-v26.2.2+0/Lavapipe_headless.v26.2.2.x86_64-w64-mingw32-cxx11.tar.gz"
