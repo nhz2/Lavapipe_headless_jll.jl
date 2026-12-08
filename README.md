@@ -15,25 +15,14 @@ The tarballs for `Lavapipe_headless_jll.jl` have been built from these sources:
 * compressed archive: https://files.pythonhosted.org/packages/7e/99/7690b6d4034fffd95959cbe0c02de8deb3098cc577c67bb6a24fe5d7caa7/markupsafe-3.0.3.tar.gz (SHA256 checksum: `722695808f4b6457b320fdc131280796bdceb04ab50fe1795cd540799ebe1698`)
 * compressed archive: https://files.pythonhosted.org/packages/7d/fa/3944b40b07da9ce895c0e6303a5ab7d53da063554f534556b134a54d6093/packaging-26.3.tar.gz (SHA256 checksum: `94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79`)
 * compressed archive: https://files.pythonhosted.org/packages/05/8e/961c0007c59b8dd7729d542c61a4d537767a59645b82a0b521206e1e25c2/pyyaml-6.0.3.tar.gz (SHA256 checksum: `d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f`)
-* files in directory, relative to originating `build_tarballs.jl`: `/home/nathan/github/Yggdrasil/L/Lavapipe/bundled`
+* files in directory, relative to originating `build_tarballs.jl`: `../bundled`
 * file: https://github.com/phracker/MacOSX-SDKs/releases/download/11.0-11.1/MacOSX11.0.sdk.tar.xz (SHA256 checksum: `c8a9ff16196be43c35b699dd293f0c0563f1239c99caa6b3d53882e556a209bd`)
 
 ## Platforms
 
 `Lavapipe_headless_jll.jl` is available for the following platforms:
 
-* `Platform("aarch64", "macos"; )` (`aarch64-apple-darwin`)
-* `Platform("aarch64", "linux"; cxxstring_abi = "cxx11", libc = "glibc")` (`aarch64-linux-gnu-cxx11`)
-* `Platform("aarch64", "linux"; cxxstring_abi = "cxx11", libc = "musl")` (`aarch64-linux-musl-cxx11`)
-* `Platform("armv6l", "linux"; cxxstring_abi = "cxx11", call_abi = "eabihf", libc = "glibc")` (`armv6l-linux-gnueabihf-cxx11`)
-* `Platform("armv6l", "linux"; cxxstring_abi = "cxx11", call_abi = "eabihf", libc = "musl")` (`armv6l-linux-musleabihf-cxx11`)
-* `Platform("armv7l", "linux"; cxxstring_abi = "cxx11", call_abi = "eabihf", libc = "glibc")` (`armv7l-linux-gnueabihf-cxx11`)
-* `Platform("armv7l", "linux"; cxxstring_abi = "cxx11", call_abi = "eabihf", libc = "musl")` (`armv7l-linux-musleabihf-cxx11`)
-* `Platform("i686", "linux"; cxxstring_abi = "cxx11", libc = "glibc")` (`i686-linux-gnu-cxx11`)
-* `Platform("powerpc64le", "linux"; cxxstring_abi = "cxx11", libc = "glibc")` (`powerpc64le-linux-gnu-cxx11`)
-* `Platform("x86_64", "macos"; )` (`x86_64-apple-darwin`)
-* `Platform("x86_64", "linux"; cxxstring_abi = "cxx11", libc = "glibc")` (`x86_64-linux-gnu-cxx11`)
-* `Platform("x86_64", "linux"; cxxstring_abi = "cxx11", libc = "musl")` (`x86_64-linux-musl-cxx11`)
+* `Platform("x86_64", "windows"; cxxstring_abi = "cxx11")` (`x86_64-w64-mingw32-cxx11`)
 
 ## Dependencies
 
