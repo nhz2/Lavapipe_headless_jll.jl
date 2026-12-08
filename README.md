@@ -22,18 +22,7 @@ The tarballs for `Lavapipe_headless_jll.jl` have been built from these sources:
 
 `Lavapipe_headless_jll.jl` is available for the following platforms:
 
-* `Platform("aarch64", "macos"; )` (`aarch64-apple-darwin`)
-* `Platform("aarch64", "linux"; cxxstring_abi = "cxx11", libc = "glibc")` (`aarch64-linux-gnu-cxx11`)
-* `Platform("aarch64", "linux"; cxxstring_abi = "cxx11", libc = "musl")` (`aarch64-linux-musl-cxx11`)
-* `Platform("armv6l", "linux"; cxxstring_abi = "cxx11", call_abi = "eabihf", libc = "glibc")` (`armv6l-linux-gnueabihf-cxx11`)
-* `Platform("armv6l", "linux"; cxxstring_abi = "cxx11", call_abi = "eabihf", libc = "musl")` (`armv6l-linux-musleabihf-cxx11`)
-* `Platform("armv7l", "linux"; cxxstring_abi = "cxx11", call_abi = "eabihf", libc = "glibc")` (`armv7l-linux-gnueabihf-cxx11`)
-* `Platform("armv7l", "linux"; cxxstring_abi = "cxx11", call_abi = "eabihf", libc = "musl")` (`armv7l-linux-musleabihf-cxx11`)
-* `Platform("i686", "linux"; cxxstring_abi = "cxx11", libc = "glibc")` (`i686-linux-gnu-cxx11`)
-* `Platform("powerpc64le", "linux"; cxxstring_abi = "cxx11", libc = "glibc")` (`powerpc64le-linux-gnu-cxx11`)
-* `Platform("x86_64", "macos"; )` (`x86_64-apple-darwin`)
-* `Platform("x86_64", "linux"; cxxstring_abi = "cxx11", libc = "glibc")` (`x86_64-linux-gnu-cxx11`)
-* `Platform("x86_64", "linux"; cxxstring_abi = "cxx11", libc = "musl")` (`x86_64-linux-musl-cxx11`)
+* `Platform("x86_64", "windows"; cxxstring_abi = "cxx11")` (`x86_64-w64-mingw32-cxx11`)
 
 ## Dependencies
 

@@ -1,13 +1,4 @@
 [[Lavapipe_headless]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "9a763019ed62f3740b3bc720a9979ff9c7de26b9"
-os = "windows"
-
-    [[Lavapipe_headless.download]]
-    sha256 = "ed439108b6b3e7c9a61b94e5141abc6d6f57727864fa5fe1e1dcd547f39ef024"
-    url = "https://github.com/nhz2/Lavapipe_headless_jll.jl/releases/download/Lavapipe_headless-v26.2.2+0/Lavapipe_headless.v26.2.2.x86_64-w64-mingw32-cxx11.tar.gz"
-[[Lavapipe_headless]]
 arch = "aarch64"
 git-tree-sha1 = "29f5bd65efff403952e932338f730cd31a229585"
 os = "macos"
@@ -127,3 +118,12 @@ os = "linux"
     [[Lavapipe_headless.download]]
     sha256 = "1c3d7a4c4748c2e49e549afba4c745e598ee962f2b851e66824c509d7a772847"
     url = "https://github.com/nhz2/Lavapipe_headless_jll.jl/releases/download/Lavapipe_headless-v26.2.2+0/Lavapipe_headless.v26.2.2.x86_64-linux-musl-cxx11.tar.gz"
+[[Lavapipe_headless]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "9a763019ed62f3740b3bc720a9979ff9c7de26b9"
+os = "windows"
+
+    [[Lavapipe_headless.download]]
+    sha256 = "ed439108b6b3e7c9a61b94e5141abc6d6f57727864fa5fe1e1dcd547f39ef024"
+    url = "https://github.com/nhz2/Lavapipe_headless_jll.jl/releases/download/Lavapipe_headless-v26.2.2+0/Lavapipe_headless.v26.2.2.x86_64-w64-mingw32-cxx11.tar.gz"
